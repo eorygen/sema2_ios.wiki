@@ -6,6 +6,7 @@ $ cd Path_to/sema2_ios/app
 $ sudo gem install -n /usr/local/bin/cocoapods
 
 Install third party library dependencies:
+
 $ pod install
 
 If you get errors, try changing Podfile file target 'sema2' to target 'sema2 - acu'. Run pod install again.
